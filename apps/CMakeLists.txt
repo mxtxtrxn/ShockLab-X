@@ -1,0 +1,2 @@
+add_executable(shocklab_info shocklab_info.cpp)
+target_link_libraries(shocklab_info PRIVATE shocklab_core)
